@@ -5,13 +5,15 @@ Proyecto correspondiente al **Segundo Parcial de Integración Tecnológica**.
 ## Descripción y Justificación del Proyecto
 
 ### Identificación del Problema
-**WatchOut** es un sistema de alarma que se activa cuando se detecta movimiento cerca del dispositivo y envía la información de cada activación a un panel web. Está pensado para personas que necesitan saber si alguien o algo ingresó a la zona monitoreada y desean consultar ese registro desde un panel web.
+**WatchOut** es un sistema de alarma que se activa cuando se detecta movimiento cerca del dispositivo Está pensado para personas que necesitan saber si alguien o algo ingresó a la zona monitoreada.
 
 ### Objetivo del Proyecto
-Utilizar un sensor de movimiento para encender un LED indicador al detectar presencia en la zona de cobertura, activar un buzzer como sonido de advertencia y enviar el registro de la alarma a un panel web.
+Utilizar un sensor de movimiento para encender un LED indicador al detectar presencia en la zona de cobertura, activar un buzzer como sonido de advertencia.
 
 ### Justificación y Presupuesto
-Una alternativa comercial en Mercado Libre tiene un costo de **26.000 ARS**, pero se limita únicamente a encender una alarma al detectar movimiento. El prototipo **WatchOut** representa una diferencia de **11.705 ARS** adicionales, incorporando como valor agregado un **panel web** para visualizar las veces que se activó la alarma.
+Una alternativa comercial en Mercado Libre tiene un costo de **26.000 ARS**, pero se limita únicamente a encender una alarma al detectar movimiento. El prototipo **WatchOut** representa una diferencia de **11.705 ARS** adicionales, incorporando como valor agregado  Arquitectura abierta: Escalable sobre 
+plataforma Arduino Uno y más fácil de mantener a futuro
+
 
 | Componente | Costo (ARS) |
 | :--- | :---: |
